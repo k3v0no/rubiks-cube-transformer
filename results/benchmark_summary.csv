@@ -1,0 +1,8 @@
+solver,n,solved_pct,mean_length,median_ms,p95_ms
+kociemba_22,1000,100.0,20.79,16,77
+kociemba_21,1000,100.0,20.59,15,165
+original_beam1024,1000,100.0,21.37,205,233
+original_beam4096,1000,100.0,20.18,668,746
+podado_beam1024,1000,99.9,22.00,204,236
+podado_beam4096,1000,100.0,20.63,689,765
+control_azar_beam4096,50,0.0,nan,55,57
